@@ -40,7 +40,7 @@ Sta all'abilità di chi scrive scegliere la combinazione migliore di formule in 
 
 ## Griglia di valutazione degli elaborati
 
-Gli elaborati previsti nel corso e nell'esame sono essenzialemnte di due tipi: svolgimento di un problema che preveda una risposta quantitativa (ad esempio, un problema o un esercizio); svolgimento di un tema o risposta ad un quesito che preveda una risposta di tipo qualitativo (ad esempio, una domanda o un problema sulla teoria). Nel secondo caso, le aree di valutazione sono solo le prime tre e i pesi vanno rinormalizzati in modo che la loro somma dia 100 (ossia, vanno moltiplicati per 100/45).
+Gli elaborati previsti nel corso e nell'esame sono essenzialemnte di due tipi: svolgimento di un problema che preveda una risposta quantitativa (ad esempio, un problema o un esercizio); svolgimento di un tema o risposta ad un quesito che preveda una risposta di tipo qualitativo (ad esempio, una domanda o un problema sulla teoria). Nel secondo caso, le aree di valutazione sono solo le prime tre e i pesi vanno rinormalizzati in modo che la loro somma dia 100 (ossia, vanno moltiplicati per 100/50).
 
 Elemento di valutazione degli elaborati:
 
@@ -50,7 +50,7 @@ Elemento di valutazione degli elaborati:
 |Proprietà di linguaggio|Aderenza alle regole della grammatica e della sintassi.  <br>Uso corretto del vocabolario.  <br>Padronanza della terminologia tecnica.|15%|
 |Capacità di sintesi|Capacità di sfruttare lo spazio consentito.  <br>Capacità di selezionare le argomentazioni pertinenti alla traccia.  <br>Capacità di selezionare i dettagli rilevanti.|15%|
 |Correttezza qualitativa|Correttezza dei procedimenti adoperati per giungere ad un dato risultato.  <br>Capacità di dare risposte adoperando considerazioni di carattere qualitativo.  <br>Padronanza delle dimensioni fisiche.  <br>Utilizzo corretto delle cifre significative.|15%|
-|Correttezza quantitativa|Capacità di approssimare l'ordine di grandezza.  <br>Capacità di approssimare il valore.|25%|
+|Correttezza quantitativa|Capacità di approssimare l'ordine di grandezza.  <br>Capacità di approssimare il valore.|35%|
 
   
 
