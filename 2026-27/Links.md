@@ -9,11 +9,3 @@
 [Valutazione degli elaborati](Valutazione%20degli%20elaborati.md)
 
 [Esercitazioni 2026-27](Esercitazioni2026-27/Esercitazioni%202026-27.md)
-
-## Slide Marigo
-
-- [M02 — Curva piana parametrizzata (presentazione HTML)](Slides/Marigo/M02.html)
-- [M02 — Curva piana parametrizzata (PDF)](Slides/Marigo/M02.pdf)
-
-- [M03 — Parametrizzazione normale: esempio dell’arco (HTML)](Slides/Marigo/M03.html)
-- [M03 — Parametrizzazione normale: esempio dell’arco (PDF)](Slides/Marigo/M03.pdf)
