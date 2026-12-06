@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="470" viewBox="0 0 1040 470">
+ <defs>
+  <marker id="blackArrow" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L11,5 L0,10 Z" fill="#19364a"/></marker>
+  <marker id="redArrow" markerWidth="15" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,6 L0,12 Z" fill="#b45532"/></marker>
+  <marker id="greenArrow" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L11,5 L0,10 Z" fill="#33846b"/></marker>
+ </defs>
+ <g font-family="Arial, sans-serif" fill="#19364a">
+  <line x1="390" y1="245" x2="690" y2="245" stroke="#c2cacf" stroke-width="2"/>
+  <line x1="540" y1="405" x2="540" y2="72" stroke="#c2cacf" stroke-width="2"/>
+  <circle cx="540" cy="245" r="150" fill="none" stroke="#19364a" stroke-width="8"/>
+  <path d="M 637,131 Q 541,89 451,124" fill="none" stroke="#33846b" stroke-width="4" marker-end="url(#greenArrow)"/>
+  <path d="M 442,359 Q 540,409 633,359" fill="none" stroke="#33846b" stroke-width="4" marker-end="url(#greenArrow)"/>
+  <circle cx="690" cy="245" r="9" fill="#b45532"/>
+  <circle cx="390" cy="245" r="9" fill="#b45532"/>
+  <circle cx="540" cy="245" r="5" fill="#19364a"/>
+  <line x1="701" y1="245" x2="862" y2="245" stroke="#b45532" stroke-width="6" marker-end="url(#redArrow)"/>
+  <line x1="379" y1="245" x2="218" y2="245" stroke="#b45532" stroke-width="6" marker-end="url(#redArrow)"/>
+  <text x="540" y="263" font-size="24" text-anchor="end">O</text>
+  <text x="540" y="62" text-anchor="middle" font-size="24">arco A: 0 &lt; s &lt; πa</text>
+  <text x="540" y="452" text-anchor="middle" font-size="24">arco B: πa &lt; s &lt; 2πa</text>
+  <path d="M 696,253 L 745,307" fill="none" stroke="#6d7d87" stroke-width="2"/>
+  <text x="748" y="335" text-anchor="start" font-size="22">s = 0 ≡ 2πa</text>
+  <path d="M 384,253 L 332,307" fill="none" stroke="#6d7d87" stroke-width="2"/>
+  <text x="328" y="335" text-anchor="end" font-size="22">s = πa</text>
+  <text x="848" y="202" text-anchor="middle" font-size="24" fill="#b45532">+F e₁</text>
+  <text x="231" y="202" text-anchor="middle" font-size="24" fill="#b45532">−F e₁</text>
+  <text x="573" y="94" font-size="17" fill="#33846b">s crescente ↶</text>
+  <line x1="540" y1="245" x2="646" y2="139" stroke="#6d7d87" stroke-width="2.4" stroke-dasharray="7 5"/>
+  <text x="593" y="178" text-anchor="start" font-size="23">a</text>
+ </g>
+</svg>

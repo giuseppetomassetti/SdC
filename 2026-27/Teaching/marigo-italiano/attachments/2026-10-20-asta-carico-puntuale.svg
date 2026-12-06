@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="305" viewBox="0 0 1020 305">
+  <defs>
+    <marker id="force-r" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L14 6 L0 12 Z" fill="#b45532"/>
+    </marker>
+    <marker id="force-l" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L14 6 L0 12 Z" fill="#b45532"/>
+    </marker>
+    <marker id="axis-r" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 5 L0 10 Z" fill="#1f4e79"/>
+    </marker>
+    <marker id="sec-r" markerWidth="13" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L13 5.5 L0 11 Z" fill="#6e5794"/>
+    </marker>
+  </defs>
+
+  <rect width="1020" height="305" rx="14" fill="#fbfaf6" stroke="#dfd7c8" stroke-width="2"/>
+
+  <!-- Part 1: Full Rod Model -->
+  <text x="35" y="32" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f4e79">1. Asta rettilinea aperta (0, ℓ) e carichi concentrati</text>
+
+  <!-- Coordinate axis s / e1 -->
+  <line x1="855" y1="52" x2="950" y2="52" stroke="#1f4e79" stroke-width="3.5" marker-end="url(#axis-r)"/>
+  <text x="875" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f4e79">t = e₁</text>
+
+  <!-- Rod body (0, ell) -->
+  <line x1="220" y1="92" x2="820" y2="92" stroke="#1f4e79" stroke-width="11" stroke-linecap="butt"/>
+
+  <!-- Ticks at 0, s1 = ell/2, ell -->
+  <line x1="220" y1="74" x2="220" y2="110" stroke="#19364a" stroke-width="3.5"/>
+  <line x1="520" y1="71" x2="520" y2="113" stroke="#b45532" stroke-width="4"/>
+  <line x1="820" y1="74" x2="820" y2="110" stroke="#19364a" stroke-width="3.5"/>
+
+  <!-- Labels for ticks -->
+  <text x="198" y="134" font-family="Arial, sans-serif" font-size="20" fill="#19364a">s = 0</text>
+  <text x="466" y="135" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#b45532">s₁ = ℓ/2 ∈ ℙ</text>
+  <text x="772" y="134" font-family="Arial, sans-serif" font-size="20" fill="#19364a">s = ℓ (libero)</text>
+
+  <!-- Force F_0 = -F e1 at s=0 (pointing left) -->
+  <line x1="214" y1="92" x2="105" y2="92" stroke="#b45532" stroke-width="5.5" marker-end="url(#force-l)"/>
+  <text x="72" y="68" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#b45532">ℱ₀ = −F e₁</text>
+
+  <!-- Force F_s1 = +F e1 at s1=ell/2 (pointing right) -->
+  <line x1="520" y1="54" x2="520" y2="85" stroke="#b45532" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <line x1="524" y1="54" x2="645" y2="54" stroke="#b45532" stroke-width="5.5" marker-end="url(#force-r)"/>
+  <text x="530" y="38" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#b45532">ℱ<tspan baseline-shift="sub" font-size="15">s₁</tspan> = +F e₁</text>
+
+  <!-- Force F_ell = 0 at s=ell -->
+  <text x="838" y="99" font-family="Arial, sans-serif" font-size="21" fill="#6d7d87">ℱ<tspan baseline-shift="sub" font-size="15">ℓ</tspan> = 0</text>
+
+  <!-- Divider -->
+  <line x1="35" y1="154" x2="985" y2="154" stroke="#dfd7c8" stroke-width="2"/>
+
+  <!-- Part 2: Cut portion (0,s) -->
+  <text x="35" y="182" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f4e79">2. Porzione aperta (0, s): il punto di taglio s non appartiene a (0, s)</text>
+
+  <!-- Case A: 0 < s <= s1 -->
+  <text x="45" y="210" font-family="Arial, sans-serif" font-size="18.5" font-weight="bold" fill="#19364a">Caso 0 &lt; s ≤ s₁ : s₁ ∉ (0, s)  ⇒  ℙ ∩ (0, s) = ∅</text>
+  <!-- Force at 0 -->
+  <line x1="194" y1="248" x2="110" y2="248" stroke="#b45532" stroke-width="5" marker-end="url(#force-l)"/>
+  <text x="108" y="276" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#b45532">−F e₁</text>
+  <!-- Segment (0, s) -->
+  <line x1="200" y1="248" x2="365" y2="248" stroke="#1f4e79" stroke-width="9"/>
+  <circle cx="200" cy="248" r="5.5" fill="#fbfaf6" stroke="#1f4e79" stroke-width="3"/>
+  <circle cx="365" cy="248" r="5.5" fill="#fbfaf6" stroke="#6e5794" stroke-width="3"/>
+  <!-- Direct internal force R(s) -->
+  <line x1="373" y1="248" x2="462" y2="248" stroke="#6e5794" stroke-width="5" marker-end="url(#sec-r)"/>
+  <text x="382" y="236" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#6e5794">R(s) = +F e₁</text>
+  <text x="195" y="286" font-family="Arial, sans-serif" font-size="17.5" fill="#19364a">0</text>
+  <text x="316" y="286" font-family="Arial, sans-serif" font-size="17.5" font-weight="bold" fill="#6e5794">s (anche s = s₁)</text>
+
+  <!-- Case B: s1 < s < ell -->
+  <text x="535" y="210" font-family="Arial, sans-serif" font-size="18.5" font-weight="bold" fill="#19364a">Caso s₁ &lt; s &lt; ℓ : s₁ ∈ (0, s)  ⇒  ℙ ∩ (0, s) = {s₁}</text>
+  <!-- Force at 0 -->
+  <line x1="614" y1="248" x2="535" y2="248" stroke="#b45532" stroke-width="5" marker-end="url(#force-l)"/>
+  <text x="535" y="276" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#b45532">−F e₁</text>
+  <!-- Segment (0, s) containing s1 -->
+  <line x1="620" y1="248" x2="880" y2="248" stroke="#1f4e79" stroke-width="9"/>
+  <circle cx="620" cy="248" r="5.5" fill="#fbfaf6" stroke="#1f4e79" stroke-width="3"/>
+  <line x1="745" y1="232" x2="745" y2="264" stroke="#b45532" stroke-width="3.5"/>
+  <line x1="748" y1="232" x2="825" y2="232" stroke="#b45532" stroke-width="4.5" marker-end="url(#force-r)"/>
+  <text x="833" y="236" font-family="Arial, sans-serif" font-size="18.5" font-weight="bold" fill="#b45532">+F e₁</text>
+  <circle cx="880" cy="248" r="5.5" fill="#fbfaf6" stroke="#6e5794" stroke-width="3"/>
+  <text x="896" y="255" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#6e5794">R(s) = 0</text>
+  <text x="615" y="286" font-family="Arial, sans-serif" font-size="17.5" fill="#19364a">0</text>
+  <text x="738" y="286" font-family="Arial, sans-serif" font-size="17.5" font-weight="bold" fill="#b45532">s₁</text>
+  <text x="875" y="286" font-family="Arial, sans-serif" font-size="17.5" font-weight="bold" fill="#6e5794">s</text>
+</svg>
